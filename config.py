@@ -18,7 +18,7 @@ class Config:
     
     # Placement Cell / TPO Admin Credentials
     TPO_USERNAME = os.getenv('TPO_USERNAME', 'tpo_admin')
-    TPO_PASSWORD = os.getenv('TPO_PASSWORD', 'change-this-password')
+    TPO_PASSWORD = os.getenv('TPO_PASSWORD', 'admin123')
     
     # Analysis & Grammar Settings
     ENABLE_LANGUAGE_TOOL = os.getenv('ENABLE_LANGUAGE_TOOL', 'false').lower() == 'true'
