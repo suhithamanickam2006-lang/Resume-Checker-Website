@@ -183,7 +183,7 @@ def upload():
         return redirect(url_for('upload'))
 
 
-@app.route('/result/<int:resume_id>')
+@app.route('/result/<resume_id>')
 def result(resume_id):
     """
     Student Diagnostic Result Dashboard with ATS Score & Fix Suggestions.
@@ -336,7 +336,7 @@ def tpo_export_csv():
     )
 
 
-@app.route('/tpo/delete/<int:resume_id>', methods=['POST'])
+@app.route('/tpo/delete/<resume_id>', methods=['POST'])
 @tpo_login_required
 def tpo_delete(resume_id):
     """
